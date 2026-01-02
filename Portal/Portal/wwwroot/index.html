@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal - GLaDOS Login</title>
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <script src="index.js"></script>
+
+</head>
+<body>
+    <!-- Main heading for the application -->
+    <h1>Portal - GLaDOS Quote System</h1>
+
+    <!-- Login status display section -->
+    <div id="loginStatus">
+        <h2>Status: <span id="statusText">Not Logged In</span></h2>
+    </div>
+
+    <hr>
+
+    <!-- Login form section -->
+    <div id="loginSection">
+        <h3>Login</h3>
+        <label for="username">Username:</label>
+        <input type="text" id="username" placeholder="Enter username">
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter password">
+        <br><br>
+        <button id="loginButton">Login</button>
+    </div>
+
+    <hr>
+
+    <!-- Action buttons section -->
+    <div id="actionSection">
+        <h3>Actions</h3>
+        <button id="getQuoteButton">Get Quote</button>
+        <button id="logoutButton">Logout</button>
+    </div>
+
+    <hr>
+
+    <!-- Output display section -->
+    <div id="outputSection">
+        <h3>Output</h3>
+        <div id="output"></div>
+    </div>
+
+
+    <script type="module">
+        import { registerStretchLevels } from "https://spazard1.github.io/webprogramming2025/src/stretchLevels.module.js";
+
+        window.addEventListener("load", () => {
+            registerStretchLevels([
+                "Glados Level",
+                "Wheatly Level",
+                "Companion Cube Level"
+            ]);
+        });
+    </script>
+</body>
+</html>
